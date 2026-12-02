@@ -1,0 +1,395 @@
+{
+  "_readme": "US list prices, read from each vendor's official public pages. Update 'checked' and each figure after re-reading the source; run scripts/check_prices.py to confirm every figure's evidence text still appears on its source page. Never guess: if a figure can't be read, set it to null and explain in 'unavailable'.",
+  "checked": "2026-11-20",
+  "currency": "USD",
+  "region": "United States",
+  "sources": {
+    "qbo_pricing": {
+      "title": "QuickBooks Online pricing",
+      "url": "https://quickbooks.intuit.com/pricing/",
+      "publisher": "Intuit"
+    },
+    "qbo_payroll": {
+      "title": "QuickBooks payroll (Workforce) pricing",
+      "url": "https://quickbooks.intuit.com/payroll/pricing/",
+      "publisher": "Intuit"
+    },
+    "qbo_changes": {
+      "title": "QuickBooks Online August pricing changes and product updates",
+      "url": "https://quickbooks.intuit.com/r/product-update/quickbooks-price-changes/",
+      "publisher": "Intuit (QuickBooks Blog, published June 26, 2026, updated October 22, 2026)"
+    },
+    "qbd_stopsell": {
+      "title": "Learn what the QuickBooks Desktop stop-sell means for your business",
+      "url": "https://quickbooks.intuit.com/learn-support/en-us/help-article/new-subscriptions/us-quickbooks-desktop-sold-july-2024/L5lkQNq7L_US_en_US",
+      "publisher": "Intuit (help article, updated October 16, 2026)"
+    },
+    "qbd_enterprise": {
+      "title": "QuickBooks Desktop Enterprise pricing",
+      "url": "https://quickbooks.intuit.com/desktop/enterprise/pricing/",
+      "publisher": "Intuit"
+    },
+    "xero_pricing": {
+      "title": "Xero US pricing plans",
+      "url": "https://www.xero.com/us/pricing-plans/",
+      "publisher": "Xero"
+    },
+    "xero_users": {
+      "title": "Small business accounting software",
+      "url": "https://www.xero.com/us/small-businesses/xero-for-small-business/",
+      "publisher": "Xero"
+    },
+    "zoho_pricing": {
+      "title": "Zoho Books pricing (US)",
+      "url": "https://www.zoho.com/us/books/pricing/",
+      "publisher": "Zoho"
+    },
+    "zoho_payroll": {
+      "title": "Zoho Payroll US pricing",
+      "url": "https://www.zoho.com/us/payroll/pricing/",
+      "publisher": "Zoho"
+    },
+    "wave_pricing": {
+      "title": "Wave pricing",
+      "url": "https://www.waveapps.com/pricing",
+      "publisher": "Wave"
+    },
+    "wave_payroll": {
+      "title": "Wave payroll",
+      "url": "https://www.waveapps.com/payroll",
+      "publisher": "Wave"
+    }
+  },
+  "vendors": {
+    "qbo": {
+      "name": "QuickBooks Online",
+      "owner": "Intuit",
+      "billing": "Charged monthly. The pricing page says there's no annual contract.",
+      "tax": "The pricing page doesn't say whether sales tax is included.",
+      "promo": {
+        "text": "70% off the monthly base price for the first 3 months for new customers on a monthly plan (Black Friday sale; the page says it ends 11/29). Per-employee, per-contractor and add-on fees aren't discounted.",
+        "endsOn": "2026-11-29",
+        "source": "qbo_pricing"
+      },
+      "plans": [
+        {
+          "id": "simple-start",
+          "name": "Simple Start",
+          "monthly": 38,
+          "users": 1,
+          "source": "qbo_pricing",
+          "evidence": "Simple Start See profit & loss in real time \\$38"
+        },
+        {
+          "id": "essentials",
+          "name": "Essentials",
+          "monthly": 85,
+          "users": 3,
+          "source": "qbo_pricing",
+          "evidence": "Essentials Track custom performance metrics \\$85"
+        },
+        {
+          "id": "plus",
+          "name": "Plus",
+          "monthly": 140,
+          "users": 5,
+          "source": "qbo_pricing",
+          "evidence": "Scale with personalized insights \\$140"
+        },
+        {
+          "id": "advanced",
+          "name": "Advanced",
+          "monthly": 340,
+          "users": 25,
+          "source": "qbo_pricing",
+          "evidence": "All-in-one financial solution \\$340"
+        }
+      ],
+      "usersNote": "Each paid plan includes a set number of users (1, 3, 5 or 25), plus accountant access. The pricing page doesn't list a price for extra users.",
+      "addons": [
+        {
+          "id": "billpay",
+          "name": "Bill Pay Elite",
+          "monthly": 45,
+          "for": [
+            "simple-start",
+            "essentials",
+            "plus"
+          ],
+          "included": [
+            "advanced"
+          ],
+          "source": "qbo_changes",
+          "evidence": "Available for \\$45/mo as an add-on to Simple Start, Essentials, Plus"
+        },
+        {
+          "id": "inventory",
+          "name": "Enhanced inventory",
+          "monthly": 40,
+          "for": [
+            "simple-start",
+            "essentials"
+          ],
+          "included": [
+            "plus",
+            "advanced"
+          ],
+          "source": "qbo_changes",
+          "evidence": "available as a \\$40/mo add-on to QuickBooks Simple Start and Essentials"
+        }
+      ],
+      "payroll": [
+        {
+          "id": "wf-payroll",
+          "name": "Workforce Payroll",
+          "base": 50,
+          "perEmployee": 7,
+          "perContractor": 0,
+          "source": "qbo_payroll",
+          "evidence": "Workforce Payroll Pay your team and get payroll taxes done for you. \\$50 \\+ \\$7/employee"
+        },
+        {
+          "id": "wf-premium",
+          "name": "Workforce Premium",
+          "base": 88,
+          "perEmployee": 13,
+          "perContractor": 0,
+          "source": "qbo_payroll",
+          "evidence": "\\$88 \\+ \\$13/employee"
+        },
+        {
+          "id": "wf-elite",
+          "name": "Workforce Elite",
+          "base": 134,
+          "perEmployee": 17,
+          "perContractor": 0,
+          "source": "qbo_payroll",
+          "evidence": "\\$134 \\+ \\$17/employee"
+        }
+      ],
+      "payrollNote": "Intuit's offer terms on its pricing page mention per-contractor fees and state tax filing fees for Workforce, but don't give amounts. Enter your own figure if they apply to you.",
+      "payrollNoteSource": "qbo_pricing"
+    },
+    "xero": {
+      "name": "Xero",
+      "owner": "Xero",
+      "billing": "Charged monthly; subscriptions auto-renew monthly until cancelled.",
+      "tax": "Prices are in USD and don't include applicable taxes.",
+      "promo": {
+        "text": "90% off the base plan for the first 6 months for new US customers buying their first organization on xero.com, with code BLKFRI906US; the page says it ends 11:59pm UTC on November 30. Add-ons aren't discounted.",
+        "endsOn": "2026-11-30",
+        "firstMonths": 6,
+        "percentOff": 90,
+        "source": "xero_pricing"
+      },
+      "plans": [
+        {
+          "id": "early",
+          "name": "Early",
+          "monthly": 27,
+          "users": null,
+          "source": "xero_pricing",
+          "evidence": "Early Usually \\$ 27",
+          "limits": "Early allows 20 invoices and 5 bills."
+        },
+        {
+          "id": "growing",
+          "name": "Growing",
+          "monthly": 59,
+          "users": null,
+          "source": "xero_pricing",
+          "evidence": "Growing Usually \\$ 59"
+        },
+        {
+          "id": "established",
+          "name": "Established",
+          "monthly": 97,
+          "users": null,
+          "source": "xero_pricing",
+          "evidence": "Then \\$97 per month"
+        }
+      ],
+      "usersNote": "Xero says all its plans include unlimited general users at no extra cost.",
+      "usersSource": "xero_users",
+      "usersEvidence": "All Xero plans include unlimited general users at no extra cost",
+      "addons": [
+        {
+          "id": "autorec",
+          "name": "Auto-reconcile (Early plan add-on)",
+          "monthly": 5,
+          "for": [
+            "early"
+          ],
+          "included": [
+            "growing",
+            "established"
+          ],
+          "source": "xero_pricing",
+          "evidence": "Auto-reconcile transactions Optional \\$5.00 per month"
+        }
+      ],
+      "payroll": [
+        {
+          "id": "gusto",
+          "name": "Xero Payroll, powered by Gusto",
+          "base": 36,
+          "perEmployee": 6,
+          "perContractor": 6,
+          "source": "xero_pricing",
+          "evidence": "Optional \\$36 a month \\+ \\$6 per employee/contractor"
+        }
+      ]
+    },
+    "zoho": {
+      "name": "Zoho Books",
+      "owner": "Zoho",
+      "billing": "Choose monthly billing, or yearly billing at a lower monthly rate.",
+      "tax": "Prices exclude local taxes.",
+      "promo": null,
+      "plans": [
+        {
+          "id": "free",
+          "name": "Free",
+          "monthly": 0,
+          "annualMonthly": 0,
+          "users": 1,
+          "source": "zoho_pricing",
+          "evidence": "1 User \\+ 1 Accountant",
+          "limits": "Zoho says the Free plan is for businesses with revenue under $50K for the financial year."
+        },
+        {
+          "id": "standard",
+          "name": "Standard",
+          "monthly": 20,
+          "annualMonthly": 15,
+          "users": 3,
+          "source": "zoho_pricing",
+          "evidence": "STANDARD Efficiently organize your transactions, accounts, reports, and books \\$ 20 \\$ 15"
+        },
+        {
+          "id": "professional",
+          "name": "Professional",
+          "monthly": 50,
+          "annualMonthly": 40,
+          "users": 5,
+          "source": "zoho_pricing",
+          "evidence": "PROFESSIONAL Confidently take on projects, track your inventory, and handle purchases \\$ 50 \\$ 40"
+        },
+        {
+          "id": "premium",
+          "name": "Premium",
+          "monthly": 70,
+          "annualMonthly": 60,
+          "users": 10,
+          "source": "zoho_pricing",
+          "evidence": "PREMIUM Enhanced customization and automation to streamline business processes \\$ 70 \\$ 60"
+        },
+        {
+          "id": "elite",
+          "name": "Elite",
+          "monthly": 150,
+          "annualMonthly": 120,
+          "users": 10,
+          "source": "zoho_pricing",
+          "evidence": "ELITE Advanced accounting bundled with full-fledged inventory management \\$ 150 \\$ 120"
+        },
+        {
+          "id": "ultimate",
+          "name": "Ultimate",
+          "monthly": 275,
+          "annualMonthly": 240,
+          "users": 15,
+          "source": "zoho_pricing",
+          "evidence": "ULTIMATE Gain deeper insights with advanced business intelligence capabilities \\$ 275 \\$ 240"
+        }
+      ],
+      "extraUser": {
+        "monthly": 3,
+        "annualMonthly": 2.5,
+        "source": "zoho_pricing",
+        "evidence": "\\$3 per user/month or \\$2.50 per user/month, billed annually",
+        "note": "Zoho's add-ons, including extra users, aren't available on the Free plan."
+      },
+      "usersNote": "Each plan includes a set number of users; extra users are $3 per user per month, or $2.50 billed yearly.",
+      "addons": [],
+      "payroll": [
+        {
+          "id": "zp-standard",
+          "name": "Zoho Payroll Standard",
+          "base": 39,
+          "baseAnnual": 29,
+          "perEmployee": 6,
+          "perEmployeeAnnual": 5,
+          "perContractor": 0,
+          "source": "zoho_payroll",
+          "evidence": "STANDARD \\$39 \\$29 /Org /Month Billed Monthly /Org /Month Billed Annually \\+\\$6/ month per employee \\+\\$5/ month per employee"
+        },
+        {
+          "id": "zp-professional",
+          "name": "Zoho Payroll Professional",
+          "base": 59,
+          "baseAnnual": 49,
+          "perEmployee": 8.5,
+          "perEmployeeAnnual": 7,
+          "perContractor": 0,
+          "source": "zoho_payroll",
+          "evidence": "PROFESSIONAL \\$59 \\$49 /Org /Month Billed Monthly /Org /Month Billed Annually \\+\\$8.5/ month per employee \\+\\$7/ month per employee"
+        }
+      ],
+      "payrollNote": "Zoho Payroll is a separate Zoho product with its own subscription."
+    },
+    "wave": {
+      "name": "Wave",
+      "owner": "Wave",
+      "billing": "Pro is $19 a month billed monthly, or $190 a year billed annually.",
+      "tax": "Wave says the Pro price is plus applicable taxes.",
+      "promo": {
+        "text": "Pro at $9.50 a month for the first 3 months on monthly billing (the page doesn't give an end date).",
+        "endsOn": null,
+        "firstMonths": 3,
+        "promoMonthly": 9.5,
+        "source": "wave_pricing"
+      },
+      "plans": [
+        {
+          "id": "starter",
+          "name": "Starter",
+          "monthly": 0,
+          "annualMonthly": 0,
+          "users": null,
+          "source": "wave_pricing",
+          "evidence": "STARTER Plan Just starting your business or looking for the basics\\? This is the place. \\$0",
+          "limits": "Starter doesn't include automatic bank imports; those are part of Pro."
+        },
+        {
+          "id": "pro",
+          "name": "Pro",
+          "monthly": 19,
+          "annualTotal": 190,
+          "users": null,
+          "source": "wave_pricing",
+          "evidence": "\\$190 USD/year Billed annually"
+        }
+      ],
+      "usersNote": "Wave's pricing page says Pro lets you add users (admin, editor or viewer) but doesn't list a per-user price or a limit.",
+      "addons": [],
+      "payroll": [
+        {
+          "id": "wave-payroll",
+          "name": "Wave Payroll (US)",
+          "base": 40,
+          "perEmployee": 6,
+          "perContractor": 6,
+          "source": "wave_payroll",
+          "evidence": "Monthly fee \\$40 USD base fee \\+ \\$6 per active employee \\+ \\$6 per independent contractor paid"
+        }
+      ]
+    },
+    "qbd": {
+      "name": "QuickBooks Desktop",
+      "owner": "Intuit",
+      "unavailable": "We couldn't read a reliable Desktop price. Intuit no longer sells new Desktop Pro Plus, Premier Plus or Mac Plus subscriptions in the US. On the day we checked, its Enterprise pricing page showed a starting figure identical to the QuickBooks Online Simple Start sale price, so we don't treat it as a Desktop price. Enter your own renewal amount from your Intuit invoice.",
+      "source": "qbd_enterprise"
+    }
+  }
+}
